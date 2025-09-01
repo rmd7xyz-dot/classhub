@@ -1,0 +1,176 @@
+/* ================= GENERAL STYLES ================= */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  color: #fff;
+  overflow-x: hidden;
+  position: relative;
+  height: 100%;
+  background: radial-gradient(circle at top, #0b0c10, #1f2833, #45a29e);
+}
+
+canvas#stars {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+/* ================= NAVIGATION ================= */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+  padding: 10px 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav a {
+  padding: 8px 15px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  color: #00ffff;
+}
+
+nav a:hover {
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  color: #fff;
+}
+
+/* ================= AUTH CONTAINER ================= */
+.auth-container {
+  max-width: 400px;
+  margin: 100px auto;
+  background: rgba(0,0,0,0.5);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px #45a29e;
+  animation: fadeIn 1s ease forwards;
+  text-align: center;
+}
+
+.auth-container input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.auth-container input:focus {
+  box-shadow: 0 0 10px #66fcf1;
+}
+
+.auth-container button {
+  width: 95%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.auth-container button:hover {
+  box-shadow: 0 0 15px #ff512f;
+}
+
+/* ================= HOME, SCROLL SECTIONS ================= */
+header {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.pinned-notice {
+  background: linear-gradient(90deg, #ff0000, #ff7f50);
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: bold;
+  box-shadow: 0 0 15px #ff0000;
+  margin: 15px auto;
+  max-width: 600px;
+}
+
+.scroll-section {
+  max-width: 600px;
+  margin: 20px auto;
+  background: rgba(255,255,255,0.05);
+  padding: 15px;
+  border-radius: 15px;
+}
+
+.scroll-section input {
+  width: 70%;
+  margin-right: 5px;
+}
+
+.scroll-section button {
+  width: 25%;
+}
+
+.scroll-section div {
+  margin-top: 10px;
+  background: rgba(255,255,255,0.1);
+  padding: 10px;
+  border-radius: 10px;
+  animation: fadeIn 0.5s ease forwards;
+}
+
+/* ================= PROFILE CARD ================= */
+.profile-card {
+  max-width: 400px;
+  margin: 50px auto;
+  background: rgba(0,0,0,0.5);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px #45a29e;
+  text-align: center;
+}
+
+/* ================= CHAT CONTAINERS ================= */
+.chat-container, #noticeContainer, #resourceContainer, #dmContainer, #classTweets {
+  max-height: 300px;
+  overflow-y: auto;
+  padding: 10px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.05);
+}
+
+.chat-container div, #noticeContainer div, #resourceContainer div, #dmContainer div, #classTweets div {
+  margin-bottom: 8px;
+  padding: 8px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.1);
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(10px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* ================= RESPONSIVE ================= */
+@media screen and (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .scroll-section input {
+    width: 100%;
+    margin-bottom: 5px;
+  }
+
+  .scroll-section button {
+    width: 100%;
+  }
+}

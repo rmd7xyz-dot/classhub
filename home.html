@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClassHub Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a href="home.html">Home</a>
+  <a href="profile.html">Profile</a>
+  <a href="notices.html">Notices</a>
+  <a href="resources.html">Resources</a>
+  <a href="groupchat.html">Group Chat</a>
+  <a href="dm.html">Direct Messages</a>
+</nav>
+
+<header>
+  <h2 id="welcomeUser">Welcome, User!</h2>
+  <div class="pinned-notice">Important: Upcoming test on Friday!</div>
+</header>
+
+<section class="scroll-section" id="allNotices">
+  <h3>All Notices</h3>
+</section>
+
+<section class="scroll-section" id="studyResources">
+  <h3>Study Resources</h3>
+</section>
+
+<section class="scroll-section" id="classTweets">
+  <h3>Class Tweets</h3>
+  <input type="text" id="tweetInput" placeholder="Post a tweet">
+  <button onclick="postTweet()">Post</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
